@@ -1,6 +1,6 @@
 {
   "name": "mowojang-cli",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "CLI Wrapper for the mowojang npm package.",
   "type": "module",
   "bin": {
@@ -28,7 +28,7 @@
   "author": "Pixelic",
   "license": "MIT",
   "dependencies": {
-    "mowojang": "1.0.1"
+    "mowojang": "1.0.2"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",
