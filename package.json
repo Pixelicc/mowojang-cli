@@ -28,7 +28,7 @@
   "author": "Pixelic",
   "license": "MIT",
   "dependencies": {
-    "mowojang": "1.0.3"
+    "mowojang": "1.0.2"
   },
   "devDependencies": {
     "@types/node": "^26.1.1",
